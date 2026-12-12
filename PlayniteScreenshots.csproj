@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Version>1.2.0</Version>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="PlayniteSDK" Version="6.14.0" ExcludeAssets="runtime" Condition="'$(PlayniteSdkPath)' == ''" />
+    <Reference Include="Playnite.SDK" HintPath="$(PlayniteSdkPath)" Private="false" Condition="'$(PlayniteSdkPath)' != ''" />
+    <Reference Include="System.Drawing" />
+    <None Update="extension.yaml" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

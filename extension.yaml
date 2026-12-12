@@ -1,0 +1,9 @@
+Id: PlayniteScreenshots_7881b74c-a393-4b9f-8084-361eb18f7d8a
+Name: Playnite Screenshots
+Author: Wanlinj1
+Version: 1.2.0
+Module: PlayniteScreenshots.dll
+Type: GenericPlugin
+Links:
+    - Name: GitHub
+      Url: https://github.com/Wanlinj1/playnite-screenshots
